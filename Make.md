@@ -1,1 +1,1 @@
-The manufacturer of a vehicle.
+The manufacturer of a vehicle. model
