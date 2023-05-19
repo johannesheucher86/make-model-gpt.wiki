@@ -1,1 +1,1 @@
-The manufacturer of a vehicle. Model
+The manufacturer of a vehicle. There are various [models](Model) for a make.
